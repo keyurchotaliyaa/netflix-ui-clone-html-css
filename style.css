@@ -1,0 +1,266 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1280,h_720,q_75,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6IlwvZlwvZjU2MmFhZjQtNWRiYi00NjAzLWEzMmItNmVmNmMyMjMwMTM2XC9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.LOYKSxIDqfPwWHR0SSJ-ugGQ6bECF0yO6Cmc0F26CQs");
+    height: 80vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1800px, 100vw);
+}
+
+nav img {
+    position: relative;
+    z-index: 10;
+    filter: brightness(1.5);
+}
+
+.main .box {
+    height: 80vh;
+    width: 100%;
+    background-color: black;
+    filter: opacity(0.8);
+    position: absolute;
+    top: 0;
+}
+
+.main nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 70vw;
+    margin: auto;
+    height: 62px;
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 10;
+    color: white;
+    gap: 20px;
+    padding: 0 30px;
+}
+
+.hero> :first-child {
+    font-weight: 800;
+    font-size: 35px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-size: 20px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 15px;
+    text-align: center;
+}
+
+.sepration {
+    height: 4px;
+    background-color: #383434;
+}
+
+.btn {
+    font-size: 14px;
+    padding: 7px 24px;
+    font-weight: 600;
+    background-color: rgba(23, 23, 23, 0.2);
+    color: white;
+    border-radius: 5px;
+    border: 1px solid rgb(130 130 130);
+
+}
+
+.btn-red {
+    font-weight: bold;
+    background-color: red;
+    color: white;
+    padding: 8px 24px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: none;
+    font-weight: 500;
+}
+
+.btn-red-sem {
+    font-weight: bold;
+    background-color: red;
+    color: white;
+    font-size: 14px;
+    padding: 8px 24px;
+    border-radius: 4px;
+    border: none;
+    font-weight: 500;
+
+}
+
+body input {
+    font-size: 14px;
+    padding: 8px 24px 8px 10px;
+    color: white;
+    border-radius: 4px;
+    border: 1px solid rgb(130 130 130);
+    background-color: rgba(23, 23, 23, 0.2);
+
+}
+
+body ::placeholder {
+    filter: brightness(50);
+}
+
+.btn-red:hover,
+.btn-red-sem:hover {
+    background-color: rgb(172, 0, 0);
+}
+
+.first {
+    height: 399px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    max-width: 70vw;
+    margin: auto;
+    align-items: center;
+}
+
+section span {
+    color: white;
+}
+
+.secImg {
+    position: relative;
+}
+
+.first video {
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    width: 400px;
+    top: 20px;
+    right: 0;
+    width: 380px;
+}
+
+.first>div :first-child {
+    font-weight: bolder;
+    font-size: 35px;
+}
+
+.first>div :nth-child(2) {
+    font-size: 20px;
+}
+
+.first div {
+    display: flex;
+    flex-direction: column;
+}
+
+.faqflex {
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    max-width: 50vw;
+    margin: auto;
+    flex-direction: column;
+    padding: 40px;
+
+}
+
+.faqbox {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(84, 84, 84);
+    width: 55vw;
+    margin: auto;
+    padding: 15px;
+    margin: 15px auto;
+    cursor: pointer;
+}
+
+.faqbox:hover {
+    background-color: #383434;
+}
+
+.faq h1 {
+    font-size: 38px;
+    color: white;
+    text-align: center;
+    padding: 24px;
+}
+
+.faqbox svg {
+    color: white;
+}
+
+.footer {
+    height: 200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    max-width: 55vw;
+    margin: auto;
+    color: white;
+    padding: 20px
+}
+
+@media screen and (max-width:800px) {
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        max-width: 55vw;
+    }
+}
+
+footer .links {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 20px;
+
+}
+
+footer .links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links a:hover {
+    color: red
+}
+
+footer .qution {
+    color: white;
+    font-size: 14px;
+    max-width: 55vw;
+    margin: auto;
+    padding: 20px;
+}
+
+.footerlast {
+    color: white;
+    max-width: 65vw;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: space-around;
+    padding: 40px;
+    text-align: center;
+}
